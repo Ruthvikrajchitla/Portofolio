@@ -1,0 +1,97 @@
+import { ProjectItem } from "@/types/portfolio";
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    slug: "polytechnic-manager",
+    indexLabel: "01",
+    title: "Polytechnic Manager",
+    theme: "Android App · EdTech & College Data Management",
+    featured: true,
+    category: "Android",
+    status: "Play Store",
+    summary:
+      "Built in Android Studio using AI and connected to a real Firebase database, then successfully deployed on Google Play Store. Handles college student records—letting admins assign attendance, subject marks, and project marks while students can view their data directly.",
+    role: "Android Builder & Firebase Setup",
+    tags: ["Android Studio", "Firebase", "Google Play Store"],
+    skillsUsed: ["Android Studio", "Firebase", "Java", "SQL", "AI-Assisted Building"],
+    liveUrl: "https://play.google.com/store/apps/details?id=com.ruthvikraj.polytechnicmanager",
+    liveLabel: "Open on Play Store",
+    visualKind: "polytechnic",
+  },
+  {
+    slug: "heaven-on-earth",
+    indexLabel: "02",
+    title: "Heaven On Earth",
+    theme: "Live Website · Worship Band Digital Home",
+    category: "Web",
+    status: "Live Domain",
+    summary:
+      "A live website architected and built with AI, connected to a real custom domain (heavenonearth.org.in), hosted in production, and handed over directly to the Heaven On Earth worship band.",
+    role: "Web Architect & Deployment Lead",
+    tags: ["Web Architecture", "Custom Domain", "Client Handover"],
+    skillsUsed: ["HTML & CSS", "Domains & Hosting", "UI Design", "AI-Assisted Building"],
+    liveUrl: "https://www.heavenonearth.org.in/",
+    liveLabel: "Visit heavenonearth.org.in",
+    visualKind: "heavenonearth",
+  },
+  {
+    slug: "docs-ai",
+    indexLabel: "03",
+    title: "Docs-AI",
+    theme: "Web Extension · AI Chat-to-PDF & Docs Exporter",
+    category: "Extension",
+    status: "Live",
+    summary:
+      "A web extension built to export conversations from AI platforms like ChatGPT, Claude, and Gemini into PDFs and Docs while keeping their visual presentation intact—triggered through a floating export button right on the AI website.",
+    role: "Extension Builder & Product Designer",
+    tags: ["Browser Extension", "ChatGPT / Claude / Gemini", "PDF & Docs Export"],
+    skillsUsed: ["Browser Extensions", "HTML & CSS", "AI-Assisted Building", "UI Design"],
+    liveUrl: "https://docs-ai-website-eake.vercel.app/",
+    liveLabel: "Visit Docs-AI Website",
+    visualKind: "docsai",
+  },
+  {
+    slug: "humynex-studio",
+    indexLabel: "04",
+    title: "Humynex Studio",
+    theme: "Live Website · Interior Design & Architecture Studio",
+    category: "Web",
+    status: "Live",
+    summary:
+      "A live website designed, built with AI, and hosted on a live deployment for an interior design company—highlighting architectural aesthetics, spatial work, and studio services.",
+    role: "Web Builder & UI Designer",
+    tags: ["Interior Design Web", "Live Hosting", "Brand Showcase"],
+    skillsUsed: ["HTML & CSS", "UI Design", "Domains & Hosting", "AI-Assisted Building"],
+    liveUrl: "https://architecture-website-two-omega.vercel.app/",
+    liveLabel: "Visit Humynex Studio",
+    visualKind: "humynex",
+  },
+  {
+    slug: "tower-of-hanoi",
+    indexLabel: "05",
+    title: "Tower of Hanoi",
+    theme: "Android Game · Classic Logic Puzzle",
+    category: "Android",
+    status: "Play Store",
+    summary:
+      "A simple Android puzzle game inspired by the classic Tower of Hanoi problem, developed in Android Studio with a clean, straightforward UI and published on Google Play Store.",
+    role: "Android Game Developer",
+    tags: ["Android Studio", "Puzzle Game", "Google Play Store"],
+    skillsUsed: ["Android Studio", "Java", "DSA", "UI Design", "AI-Assisted Building"],
+    liveUrl: "https://play.google.com/store/apps/details?id=com.Ruthvik.towerofhanoi",
+    liveLabel: "Open on Play Store",
+    visualKind: "hanoi",
+  },
+];
+
+export const BROADER_EXPLORATIONS_SUMMARY = {
+  heading: "Beyond these 5 shipped releases",
+  body: "Alongside shipping live websites, Play Store Android apps, and browser extensions, I actively work across many other fields—including game development with AI, building AI agents, multi-agent loop orchestration, and several exploratory projects still in progress. With AI as my co-builder, I can take products from idea to working release across domains.",
+  areas: [
+    "Websites & Custom Domains",
+    "Android Apps (Firebase & Play Store)",
+    "Browser Extensions",
+    "Game Development with AI",
+    "AI Agents & Multi-Agent Loops",
+  ],
+};
